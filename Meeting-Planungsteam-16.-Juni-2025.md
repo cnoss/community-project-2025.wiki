@@ -10,6 +10,8 @@
 ## Themen
 1. Programm für die nächsten Wochen
 - [Vortragsnachmittag mit Alumni](https://github.com/cnoss/community-project/issues/55) 
+- [Tech-Demo: Zeig dein Projekt](https://github.com/cnoss/community-project/issues/69)
+- [Plakate gestalten](https://github.com/cnoss/community-project/issues/81)
 
 2. Spielregeln
 - [Spielzeit ausdehnen?](https://github.com/cnoss/community-project/discussions/176)
