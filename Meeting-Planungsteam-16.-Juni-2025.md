@@ -6,3 +6,12 @@
 - [Sahrah](https://github.com/Sahrah)
 - [Nikolay](https://github.com/Kolyaskodb)
 - [Christian](https://github.com/cnoss)
+
+## Themen
+1. Programm für die nächsten Wochen
+- 
+2. Spielregeln
+- [Spielzeit ausdehnen?](https://github.com/cnoss/community-project/discussions/176)
+
+## Punkte-Fragen:
+- [Teilnahme am Hochschulsportangebot](https://github.com/cnoss/community-project/issues/137)
