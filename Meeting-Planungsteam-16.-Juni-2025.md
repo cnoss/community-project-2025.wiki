@@ -20,5 +20,6 @@
 3. Orga
 - Sciebo Link zur Ablage der Bilder und Videos
 
-## Punkte-Fragen:
+## Punkte-Fragen
 - [Teilnahme am Hochschulsportangebot](https://github.com/cnoss/community-project/issues/137)
+- Das Ding mit dem duzen
