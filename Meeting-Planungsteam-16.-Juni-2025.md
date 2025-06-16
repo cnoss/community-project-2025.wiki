@@ -9,7 +9,8 @@
 
 ## Themen
 1. Programm für die nächsten Wochen
-- 
+- [Vortragsnachmittag mit Alumni](https://github.com/cnoss/community-project/issues/55) 
+
 2. Spielregeln
 - [Spielzeit ausdehnen?](https://github.com/cnoss/community-project/discussions/176)
 
